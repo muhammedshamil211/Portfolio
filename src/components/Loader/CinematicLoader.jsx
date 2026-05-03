@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { createTimeline } from "animejs";
+import styles from "./CinematicLoader.module.css";
 
 export default function CinematicLoader({ onComplete }) {
   const containerRef = useRef(null);
@@ -58,33 +59,8 @@ export default function CinematicLoader({ onComplete }) {
   if (!isVisible) return null;
 
   return (
-    <div
-      ref={containerRef}
-      style={{
-        position: "fixed",
-        top: 0,
-        left: 0,
-        width: "100vw",
-        height: "100vh",
-        backgroundColor: "#02040A", // Pure cinematic black
-        display: "flex",
-        alignItems: "center",
-        justifyContent: "center",
-        zIndex: 10000,
-        pointerEvents: "none"
-      }}
-    >
-      <div
-        ref={textRef}
-        style={{
-          fontFamily: "var(--font-sans)",
-          fontSize: "18px",
-          letterSpacing: "0.4em",
-          textTransform: "uppercase",
-          color: "#fff",
-          opacity: 0.72
-        }}
-      >
+    <div ref={containerRef} className={styles.loaderContainer}>
+      <div ref={textRef} className={styles.loaderText}>
         Entering the Experience
       </div>
     </div>

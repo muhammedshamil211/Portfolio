@@ -2,12 +2,11 @@ import "./globals.css";
 
 import Navbar from "@/components/Navbar/Navbar";
 import SmoothScroll from "@/components/SmoothScroll/SmoothScroll";
-import CustomCursor from "@/components/CustomCursor/CustomCursor";
 
 import Script from "next/script";
 
 export const metadata = {
-  metadataBase: new URL('https://shamil.dev'), // Replace with your actual domain
+  metadataBase: new URL('https://muhammedshamil-mernstack-developer.vercel.app/'), // Replace with your actual domain
   title: {
     default: "Shamil Muhammed | Professional MERN Stack Developer",
     template: "%s | Shamil Muhammed"
@@ -84,7 +83,6 @@ export default function RootLayout({ children }) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
         <SmoothScroll>
-          <CustomCursor />
           <div className="ambient-light-1" />
           <div className="ambient-light-2" />
           <Navbar />

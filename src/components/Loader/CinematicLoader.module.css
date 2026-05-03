@@ -1,0 +1,52 @@
+.loaderContainer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #02040A;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  pointer-events: none;
+}
+
+.loaderText {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: #fff;
+  opacity: 0.72;
+  text-align: center;
+  width: 90%;
+}
+
+@media (max-width: 1024px) {
+  .loaderText {
+    font-size: 16px;
+    letter-spacing: 0.35em;
+  }
+}
+
+@media (max-width: 768px) {
+  .loaderText {
+    font-size: 14px;
+    letter-spacing: 0.3em;
+  }
+}
+
+@media (max-width: 480px) {
+  .loaderText {
+    font-size: 12px;
+    letter-spacing: 0.25em;
+  }
+}
+
+@media (max-width: 360px) {
+  .loaderText {
+    font-size: 11px;
+    letter-spacing: 0.2em;
+  }
+}
